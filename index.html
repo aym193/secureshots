@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SecureShots – a private camera and photo vault for Android</title>
+<meta name="description" content="SecureShots is a private Android camera and photo vault. Photos are encrypted on your phone, named by you, and searchable. Optional encrypted backup to your own Google Drive.">
+<style>
+  :root { --bg:#ffffff; --text:#1b1f2a; --muted:#5a6275; --accent:#2f3e8f; --line:#dfe3ee; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12141c; --text:#e8eaf2; --muted:#a3aabd; --accent:#9aa8ff; --line:#2a2e3d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height:1.6; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 8px; }
+  h2 { font-size: 1.2rem; margin: 36px 0 8px; }
+  p, li { color: var(--text); }
+  .lead { color: var(--muted); font-size: 1.1rem; margin: 0 0 24px; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>SecureShots</h1>
+  <p class="lead">A private camera and photo vault for Android. Your photos stay on your phone, encrypted, and out of your normal gallery.</p>
+
+  <h2>What the app does</h2>
+  <ul>
+    <li>Take photos inside the app, or import existing photos with the Android photo picker. They never appear in the phone's gallery or in Google Photos.</li>
+    <li>Give each photo a name, which is also written on the picture, and an optional description. Text found in a photo is read on your phone and suggested as the description.</li>
+    <li>Search by name or description to find a photo instantly.</li>
+    <li>Lock the app with your phone's screen lock or fingerprint, or with an app PIN.</li>
+    <li>Every photo is encrypted with AES-256-GCM, using a key kept in the Android Keystore.</li>
+  </ul>
+
+  <h2>Optional Cloud Sync with Google Drive</h2>
+  <p>Cloud Sync is off by default. If you turn it on, you sign in with your Google Account and SecureShots stores encrypted copies of your photos in the hidden app data folder of your own Google Drive. The app asks for one permission only, access to its own app data folder (<code>drive.appdata</code>). Photos are encrypted on your phone before upload with a recovery passphrase that only you know, so the developer and Google cannot read them. This lets you restore your photos when you change phones.</p>
+
+  <h2>Privacy</h2>
+  <p>SecureShots has no ads, no analytics and no developer servers. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <footer>
+    <p>Contact: <a href="mailto:aymanebelallam12@gmail.com"></a></p>
+  </footer>
+</main>
+</body>
+</html>

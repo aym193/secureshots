@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SecureShots – Privacy Policy</title>
+<style>
+  :root { --bg:#ffffff; --text:#1b1f2a; --muted:#5a6275; --accent:#2f3e8f; --line:#dfe3ee; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12141c; --text:#e8eaf2; --muted:#a3aabd; --accent:#9aa8ff; --line:#2a2e3d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height:1.65; }
+  main { max-width: 700px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 1.9rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>SecureShots Privacy Policy</h1>
+  <p class="meta">Last updated: December 1, 2026</p>
+
+  <p>SecureShots ("the app") is a private camera and photo vault for Android, published by YOUR_NAME ("the developer"). This policy explains what data the app handles and what happens to it.</p>
+
+  <h2>1. Data stored on your device</h2>
+  <ul>
+    <li><strong>Photos</strong> you take in the app or import from your phone. They are stored in the app's private storage and encrypted with AES-256-GCM, using a key held in the Android Keystore.</li>
+    <li><strong>Names and descriptions</strong> you type for your photos, and text detected inside a photo by on-device text recognition. They are stored in the app's private database on your phone.</li>
+    <li><strong>App lock settings</strong>, including a salted hash of your app PIN if you choose one. The PIN itself is never stored.</li>
+  </ul>
+  <p>Text recognition runs entirely on your phone. Your photos are not sent anywhere for analysis.</p>
+
+  <h2>2. Permissions</h2>
+  <ul>
+    <li><strong>Camera</strong>, to take photos inside the app.</li>
+    <li>The app does not request access to your photo library or storage. Photos you import are chosen by you through the Android photo picker.</li>
+    <li><strong>Internet</strong>, used only if you turn on Cloud Sync (section 3).</li>
+  </ul>
+
+  <h2>3. Optional Cloud Sync with Google Drive</h2>
+  <p>Cloud Sync is off by default. If you turn it on:</p>
+  <ul>
+    <li>You sign in with your Google Account. The app requests a single permission, access to its own hidden app data folder in your Google Drive (<code>https://www.googleapis.com/auth/drive.appdata</code>). It cannot see your other Drive files.</li>
+    <li>Your photos, names and descriptions are encrypted on your phone, with a key derived from a recovery passphrase or recovery key that only you know, before they are uploaded. The developer and Google cannot read the content. If you lose your passphrase or recovery key, the cloud backup cannot be recovered.</li>
+    <li>The encrypted files are stored in your own Google Drive and are used only to back up and restore your photos on your devices.</li>
+  </ul>
+  <p>The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>4. What the developer collects</h2>
+  <p>Nothing. The developer does not run servers for this app, does not receive your photos or data, and the app contains no advertising, no analytics and no third-party tracking. Data is never sold or shared.</p>
+
+  <h2>5. Sharing</h2>
+  <p>The app only shares a photo outside the app when you choose to share it. Before sharing, the app warns you that the photo leaves the protected vault. Once shared, the photo is handled by the app you shared it with.</p>
+
+  <h2>6. Deleting your data</h2>
+  <ul>
+    <li>Delete photos inside the app at any time. This removes the encrypted files and their names and descriptions from your phone.</li>
+    <li>Uninstalling the app removes all local data.</li>
+    <li>If you used Cloud Sync, use "Delete all cloud data" in the app's Settings. You can also remove the app's access in your Google Account (Security, then third-party access), and delete the app's hidden data from Google Drive settings under "Manage apps".</li>
+  </ul>
+
+  <h2>7. Children</h2>
+  <p>The app is not directed at children under 13 and the developer does not knowingly collect data from them.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>If this policy changes, the new version will be published at this address with an updated date.</p>
+
+  <h2>9. Contact</h2>
+  <p>Questions about this policy: <a href="mailto:aymanebelallam12@gmail.com"></a></p>
+
+  <footer>
+    <p><a href="index.html">Back to SecureShots</a></p>
+  </footer>
+</main>
+</body>
+</html>
